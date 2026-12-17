@@ -1,0 +1,20 @@
+{
+  "phase.work": "Focus",
+  "phase.short": "Short break",
+  "phase.long": "Long break",
+  "tooltip.idle": "Pomodoro: left click to start, right click for options",
+  "tooltip.running": "%1: %2 left (left click pauses, middle click skips)",
+  "tooltip.paused": "%1 paused: %2 left (left click resumes)",
+  "popup.round": "Round %1 of %2",
+  "popup.done": { "one": "%1 focus session done", "other": "%1 focus sessions done" },
+  "button.start": "Start",
+  "button.pause": "Pause",
+  "button.resume": "Resume",
+  "button.skip": "Skip",
+  "button.reset": "Reset",
+  "notify.work.title": "Back to work",
+  "notify.work.body": "Focus for %1 minutes",
+  "notify.short.title": "Time for a short break",
+  "notify.long.title": "Time for a long break",
+  "notify.break.body": "Rest for %1 minutes"
+}

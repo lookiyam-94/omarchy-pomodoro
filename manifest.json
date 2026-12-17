@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "lookiyam.pomodoro",
+  "name": "Pomodoro",
+  "version": "1.0.0",
+  "author": "lookiyam",
+  "license": "MIT",
+  "description": "Pomodoro timer in the bar: work and break cycles with notifications.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Pomodoro",
+    "description": "Work and break countdown with a long break every few rounds",
+    "category": "Time",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
